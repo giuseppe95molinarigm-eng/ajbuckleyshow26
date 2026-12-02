@@ -1,0 +1,355 @@
+{
+ "pages": 106,
+ "recipes": [
+  {
+   "title": "Buckley’s Brown Butter Chocolate Chip Cookies",
+   "pages": 2,
+   "tight": 2,
+   "lastFill": 94
+  },
+  {
+   "title": "Lab Tech Sugar Cookies with Cream Cheese Icing",
+   "pages": 2,
+   "tight": 3,
+   "lastFill": 95
+  },
+  {
+   "title": "Sonny’s Snickerdoodles",
+   "pages": 2,
+   "tight": 1,
+   "lastFill": 89
+  },
+  {
+   "title": "Gingerbread Recruits",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 88
+  },
+  {
+   "title": "Snowball Fight Cookies",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 81
+  },
+  {
+   "title": "Foxhole Fudge",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 84
+  },
+  {
+   "title": "Silent Night Cheesecake",
+   "pages": 2,
+   "tight": 4,
+   "lastFill": 74
+  },
+  {
+   "title": "Naughty List Pecan Pie Bars",
+   "pages": 2,
+   "tight": 1,
+   "lastFill": 97
+  },
+  {
+   "title": "All Bark, All Bite Peppermint Bark",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 92
+  },
+  {
+   "title": "Peacekeeper Pumpkin Pie",
+   "pages": 2,
+   "tight": 1,
+   "lastFill": 78
+  },
+  {
+   "title": "Deviled Eggs of Christmas Past",
+   "pages": 2,
+   "tight": 2,
+   "lastFill": 76
+  },
+  {
+   "title": "Sonny’s Texas Sausage Balls",
+   "pages": 2,
+   "tight": 2,
+   "lastFill": 79
+  },
+  {
+   "title": "Breach and Clear Jalapeno Poppers",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 81
+  },
+  {
+   "title": "Pigs in a Cheese Blanket",
+   "pages": 2,
+   "tight": 2,
+   "lastFill": 90
+  },
+  {
+   "title": "The 21 Foot Rule Buffalo Chicken Dip",
+   "pages": 2,
+   "tight": 2,
+   "lastFill": 62
+  },
+  {
+   "title": "Meatball Ornaments",
+   "pages": 2,
+   "tight": 4,
+   "lastFill": 70
+  },
+  {
+   "title": "Lowcountry Hot Crab Dip",
+   "pages": 2,
+   "tight": 2,
+   "lastFill": 69
+  },
+  {
+   "title": "The Reveal Mac and Cheese",
+   "pages": 3,
+   "tight": 0,
+   "lastFill": 48
+  },
+  {
+   "title": "Stuffing That Fooled Grandma",
+   "pages": 2,
+   "tight": 2,
+   "lastFill": 73
+  },
+  {
+   "title": "No Potato Mashed Potatoes",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 77
+  },
+  {
+   "title": "Bravo Three Buns",
+   "pages": 2,
+   "tight": 4,
+   "lastFill": 77
+  },
+  {
+   "title": "Ghostfacer Garlic Knots",
+   "pages": 3,
+   "tight": 0,
+   "lastFill": 48
+  },
+  {
+   "title": "BOD Soft Pretzels",
+   "pages": 2,
+   "tight": 2,
+   "lastFill": 87
+  },
+  {
+   "title": "Crowe’s Nest Cheddar Biscuits",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 81
+  },
+  {
+   "title": "Christmas Morning Cinnamon Rolls",
+   "pages": 2,
+   "tight": 3,
+   "lastFill": 95
+  },
+  {
+   "title": "Christmas Morning Protein Bagels",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 88
+  },
+  {
+   "title": "The House Hot Chocolate",
+   "pages": 2,
+   "tight": 4,
+   "lastFill": 63
+  }
+ ],
+ "problems": [],
+ "outline": [
+  {
+   "title": "Contents",
+   "level": 0,
+   "page": 2
+  },
+  {
+   "title": "Health Is Wealth",
+   "level": 0,
+   "page": 5
+  },
+  {
+   "title": "How This Book Works",
+   "level": 0,
+   "page": 8
+  },
+  {
+   "title": "Part One: Desserts",
+   "level": 0,
+   "page": 10
+  },
+  {
+   "title": "01  Buckley's Brown Butter Chocolate Chip Cookies",
+   "level": 1,
+   "page": 12
+  },
+  {
+   "title": "02  Lab Tech Sugar Cookies with Cream Cheese Icing",
+   "level": 1,
+   "page": 15
+  },
+  {
+   "title": "03  Sonny's Snickerdoodles",
+   "level": 1,
+   "page": 18
+  },
+  {
+   "title": "04  Gingerbread Recruits",
+   "level": 1,
+   "page": 21
+  },
+  {
+   "title": "05  Snowball Fight Cookies",
+   "level": 1,
+   "page": 24
+  },
+  {
+   "title": "06  Foxhole Fudge",
+   "level": 1,
+   "page": 27
+  },
+  {
+   "title": "07  Silent Night Cheesecake",
+   "level": 1,
+   "page": 30
+  },
+  {
+   "title": "08  Naughty List Pecan Pie Bars",
+   "level": 1,
+   "page": 33
+  },
+  {
+   "title": "09  All Bark, All Bite Peppermint Bark",
+   "level": 1,
+   "page": 36
+  },
+  {
+   "title": "10  Peacekeeper Pumpkin Pie",
+   "level": 1,
+   "page": 39
+  },
+  {
+   "title": "Part Two: Bring It to the Party",
+   "level": 0,
+   "page": 42
+  },
+  {
+   "title": "11  Deviled Eggs of Christmas Past",
+   "level": 1,
+   "page": 44
+  },
+  {
+   "title": "12  Sonny's Texas Sausage Balls",
+   "level": 1,
+   "page": 47
+  },
+  {
+   "title": "13  Breach and Clear Jalapeno Poppers",
+   "level": 1,
+   "page": 50
+  },
+  {
+   "title": "14  Pigs in a Cheese Blanket",
+   "level": 1,
+   "page": 53
+  },
+  {
+   "title": "15  The 21 Foot Rule Buffalo Chicken Dip",
+   "level": 1,
+   "page": 56
+  },
+  {
+   "title": "16  Meatball Ornaments",
+   "level": 1,
+   "page": 59
+  },
+  {
+   "title": "17  Lowcountry Hot Crab Dip",
+   "level": 1,
+   "page": 62
+  },
+  {
+   "title": "18  The Reveal Mac and Cheese",
+   "level": 1,
+   "page": 65
+  },
+  {
+   "title": "19  Stuffing That Fooled Grandma",
+   "level": 1,
+   "page": 69
+  },
+  {
+   "title": "20  No Potato Mashed Potatoes",
+   "level": 1,
+   "page": 72
+  },
+  {
+   "title": "Part Three: Breads",
+   "level": 0,
+   "page": 75
+  },
+  {
+   "title": "21  Bravo Three Buns",
+   "level": 1,
+   "page": 77
+  },
+  {
+   "title": "22  Ghostfacer Garlic Knots",
+   "level": 1,
+   "page": 80
+  },
+  {
+   "title": "23  BOD Soft Pretzels",
+   "level": 1,
+   "page": 84
+  },
+  {
+   "title": "24  Crowe's Nest Cheddar Biscuits",
+   "level": 1,
+   "page": 87
+  },
+  {
+   "title": "25  Christmas Morning Cinnamon Rolls",
+   "level": 1,
+   "page": 90
+  },
+  {
+   "title": "26  Christmas Morning Protein Bagels",
+   "level": 1,
+   "page": 93
+  },
+  {
+   "title": "Bonus: The Hot Chocolate Bar",
+   "level": 0,
+   "page": 96
+  },
+  {
+   "title": "The House Hot Chocolate",
+   "level": 1,
+   "page": 98
+  },
+  {
+   "title": "The Lineup",
+   "level": 1,
+   "page": 101
+  },
+  {
+   "title": "The Mix",
+   "level": 1,
+   "page": 103
+  },
+  {
+   "title": "Before You Go",
+   "level": 0,
+   "page": 104
+  }
+ ]
+}

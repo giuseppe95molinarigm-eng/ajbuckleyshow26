@@ -1,0 +1,176 @@
+@font-face { font-family: Barlow; font-weight: 400; src: url(fonts/barlow-latin-400-normal.woff2); }
+@font-face { font-family: Barlow; font-weight: 400; font-style: italic; src: url(fonts/barlow-latin-400-italic.woff2); }
+@font-face { font-family: Barlow; font-weight: 500; src: url(fonts/barlow-latin-500-normal.woff2); }
+@font-face { font-family: Barlow; font-weight: 500; font-style: italic; src: url(fonts/barlow-latin-500-italic.woff2); }
+@font-face { font-family: Barlow; font-weight: 600; src: url(fonts/barlow-latin-600-normal.woff2); }
+@font-face { font-family: Barlow; font-weight: 700; src: url(fonts/barlow-latin-700-normal.woff2); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 600; src: url(fonts/barlow-condensed-latin-600-normal.woff2); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url(fonts/barlow-condensed-latin-700-normal.woff2); }
+@font-face { font-family: "Big Shoulders"; font-weight: 800; src: url(fonts/big-shoulders-display-latin-800-normal.woff2); }
+
+:root {
+  --bg: #141312; --box: #1f2124; --rule: #34373b; --acc: #d08a3c; --cream: #ece5d6;
+  --body: #c9c1b2; --muted: #a6a299; --green: #3e6250; --red: #9a3030; --swap: #f1ede3;
+  --disp: "Big Shoulders", sans-serif; --cond: "Barlow Condensed", sans-serif;
+}
+@page { size: 324pt 576pt; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); }
+body { font-family: Barlow, sans-serif; color: var(--body); font-size: 12.5pt; line-height: 18.75pt;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; font-kerning: normal; }
+#src { position: absolute; left: -10000px; top: 0; width: 324pt; }
+p, h1, h2, h3, ul, ol, blockquote { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { color: inherit; text-decoration: none; }
+.acc { color: var(--acc); }
+
+/* ---------- page shell ---------- */
+.page { width: 324pt; height: 576pt; position: relative; overflow: hidden; background: var(--bg); break-after: page; }
+.page:last-child { break-after: auto; }
+.content { position: absolute; left: 28.8pt; right: 28.8pt; top: 39.6pt; height: 493.2pt; }
+.inner { display: flow-root; }
+.folio { position: absolute; left: 0; right: 0; top: 549.5pt; text-align: center; font: 600 9pt/1 var(--cond); color: var(--acc); letter-spacing: 0.02em; }
+
+/* block rhythm: every flow block owns its top margin; the first one on a page loses it */
+.inner > .b:first-child { margin-top: 0 !important; }
+
+/* ---------- shared type ---------- */
+.kicker { font: 600 9.5pt/12pt var(--cond); letter-spacing: 0.2em; text-transform: uppercase; color: var(--acc); }
+h1, .h1 { font-family: var(--disp); font-weight: 800; text-transform: uppercase; color: var(--cream); letter-spacing: 0.005em; }
+.h46 { font-size: 46pt; line-height: 42pt; margin-top: 6pt; }
+.h40 { font-size: 40pt; line-height: 37pt; margin-top: 6pt; }
+.h34 { font-size: 34pt; line-height: 33pt; margin-top: 6pt; }
+.contents .h40 { margin-top: 0; }
+.lede { font-weight: 500; font-size: 14pt; line-height: 19.5pt; color: var(--cream); margin-top: 14pt; }
+.essay > p.b, .essay p.b { margin-top: 8.25pt; }
+.essay .lede.b { margin-top: 14pt; }
+.essay .h46 + .lede, .essay .h40 + .lede { margin-top: 18pt; }
+.essay .intro { font-weight: 500; color: var(--cream); margin-top: 14pt; font-size: 12pt; line-height: 18pt; }
+.ilab { font: 600 12.5pt/1 var(--cond); letter-spacing: 0.1em; text-transform: uppercase; color: var(--acc); margin-right: 4pt; }
+.xref { color: var(--acc); text-decoration: underline; text-underline-offset: 2pt; }
+.sign { margin-top: 16pt; }
+.sign .sd { font-style: italic; font-size: 10pt; line-height: 14pt; color: var(--muted); }
+.sign .sn { font: 800 22pt/24pt var(--disp); text-transform: uppercase; color: var(--acc); }
+.sub { font: 800 16pt/18pt var(--disp); text-transform: uppercase; color: var(--acc); letter-spacing: 0.02em; margin-top: 16pt; }
+.lab { font: 700 9.5pt/12pt var(--cond); letter-spacing: 0.16em; text-transform: uppercase; color: var(--acc); }
+
+/* ---------- copyright ---------- */
+.copyright .cbox { padding-top: 228pt; font-size: 9.5pt; line-height: 14.25pt; color: var(--muted); }
+.copyright .cbox p + p { margin-top: 6.75pt; }
+.copyright .cname { font-weight: 600; color: var(--cream); }
+
+/* ---------- contents ---------- */
+.glance { font-style: italic; color: var(--muted); margin-top: 8pt; }
+.tap { font-style: italic; font-size: 10pt; line-height: 14pt; color: var(--muted); margin-top: 3pt; margin-bottom: 6pt; }
+.toc li { border-top: 0.75pt solid var(--rule); padding: 7pt 0 6pt; }
+.toc li a { display: flex; align-items: baseline; }
+.toc .tn { flex: 0 0 27.4pt; font: 800 12pt/1 var(--disp); color: var(--acc); }
+.toc .tt { font: 600 10.5pt/13pt var(--cond); letter-spacing: 0.06em; text-transform: uppercase; color: var(--cream); }
+.toc small { display: block; padding-left: 27.4pt; font-style: italic; font-size: 10pt; line-height: 13pt; color: var(--muted); }
+.toc li.part { padding: 7pt 0 6pt; }
+.toc li.part a { font: 600 10.5pt/13pt var(--cond); letter-spacing: 0.06em; text-transform: uppercase; color: var(--acc); }
+.toc li.bonus { margin-top: 14pt; border-top: 0; padding-bottom: 4pt; }
+.toc li.bonus + li { border-top: 1.25pt solid var(--rule); }
+.toc.mini { margin-top: 16pt; }
+.toc.mini li { padding: 6pt 0 5pt; }
+
+/* ---------- how this book works / kitchen rules ---------- */
+.how .sub { margin-top: 18pt; }
+.rules li { display: flex; border-top: 0.75pt solid var(--rule); padding: 8pt 0 9pt; }
+.rules li:first-child { margin-top: 6pt; }
+.rules .n { flex: 0 0 32.4pt; font: 800 18pt/18.75pt var(--disp); color: var(--acc); }
+.rules p { color: var(--body); }
+.inner > .rules-item:first-child { border-top: 0; }
+
+/* ---------- title page ---------- */
+.title { padding: 0 28.8pt; }
+.title .kicker { position: absolute; left: 28.8pt; top: 79pt; }
+.title hr.short { position: absolute; left: 28.8pt; top: 102.5pt; width: 50pt; margin: 0; border: 0; border-top: 1.5pt solid var(--acc); }
+.title .ttl { position: absolute; left: 28.8pt; top: 117pt; font-size: 64pt; line-height: 54.8pt; }
+.title .subtitle { position: absolute; left: 28.8pt; right: 28.8pt; top: 250.5pt; font-weight: 500; font-style: italic; font-size: 13pt; line-height: 17.3pt; color: var(--body); }
+.title .author { position: absolute; left: 28.8pt; right: 28.8pt; top: 503pt; border-top: 0.75pt solid var(--rule); padding-top: 11pt; }
+.title .author p { font: 800 20pt/1 var(--disp); letter-spacing: 0.12em; text-transform: uppercase; color: var(--cream); }
+
+/* ---------- openers ---------- */
+.opener .photo { position: absolute; left: 0; top: 0; width: 324pt; height: 432pt; object-fit: cover; }
+.opener .band { position: absolute; left: 28.8pt; right: 28.8pt; top: 432pt; height: 144pt; display: flex; flex-direction: column; justify-content: center; padding-top: 6pt; }
+.opener .olabel { font: 800 15pt/18pt var(--disp); color: var(--acc); }
+.opener .otitle { font-size: 26pt; line-height: 24pt; margin-top: 4pt; }
+.part .full { position: absolute; inset: 0; width: 324pt; height: 576pt; object-fit: cover; }
+.part .ptext { position: absolute; left: 28.8pt; right: 28.8pt; top: 50pt; }
+.part .ptitle { font-size: 54pt; line-height: 50pt; margin-top: 10pt; }
+
+/* ---------- recipe ---------- */
+.recipe .meta { font-style: italic; color: var(--muted); }
+.recipe .stats { margin-top: 6pt; }
+.recipe .stats li { font: 600 10.5pt/15.7pt var(--cond); letter-spacing: 0.1em; text-transform: uppercase; color: var(--cream); padding-left: 14.4pt; position: relative; }
+.recipe .stats li::before { content: ""; position: absolute; left: 0; top: 7.4pt; width: 8.6pt; height: 1.5pt; background: var(--acc); }
+.recipe .tags { margin-top: 12pt; border-top: 0.75pt solid var(--rule); border-bottom: 0.75pt solid var(--rule); padding: 9pt 0 6.5pt; }
+.recipe .tags p:not(.lab) { font-size: 11.5pt; line-height: 14.2pt; color: var(--cream); }
+.recipe .tag + .tag { margin-top: 3pt; }
+.recipe .tags p.tnote { font-style: italic; color: var(--body); margin-top: 7pt; }
+.recipe .swap { background: var(--green); margin: 8.5pt 0 0.5pt; padding: 7.5pt 8.6pt 8pt; }
+.recipe .swap .lab { color: var(--swap); }
+.recipe .swap p:not(.lab) { color: var(--swap); line-height: 15pt; }
+.recipe .headnote { margin-top: 13pt; border-left: 3pt solid var(--acc); padding: 1pt 0 2pt 12.3pt; }
+.recipe .headnote p { font-weight: 500; font-style: italic; font-size: 12pt; line-height: 18pt; color: var(--cream); }
+.need { margin-top: 14pt; background: var(--box); padding: 11pt 11.5pt 9pt; }
+.need .nh { font: 800 16pt/18pt var(--disp); text-transform: uppercase; color: var(--acc); letter-spacing: 0.02em; margin-bottom: 2pt; }
+.need li { font-size: 11.5pt; line-height: 15pt; color: var(--cream); padding: 4.5pt 0; }
+.need li + li { border-top: 0.75pt solid var(--rule); }
+.step { display: flex; margin-top: 9pt; }
+.sub + .step { margin-top: 4pt; }
+.step .n { flex: 0 0 25.6pt; font: 800 17pt/18.75pt var(--disp); color: var(--acc); }
+.step p { color: var(--cream); }
+.note { margin-top: 14pt; background: var(--box); padding: 10pt 11.5pt 11pt; }
+.note p:not(.lab) { color: var(--cream); margin-top: 3pt; }
+.reveal { margin-top: 15pt; background: var(--acc); padding: 9.5pt 13pt 12pt; color: var(--bg); }
+.reveal .rh { font: 800 18pt/22pt var(--disp); text-transform: uppercase; color: var(--bg); }
+.reveal p:not(.rh) { font-weight: 500; color: var(--bg); }
+.reveal strong { font-weight: 700; }
+
+/* tighter rhythm, applied per recipe only when it saves a page */
+.tight1 .step { margin-top: 6pt; }
+.tight1 .reveal { margin-top: 11pt; }
+.tight1 .need { margin-top: 11pt; }
+.tight1 .sub { margin-top: 12pt; }
+.tight2 .need li { padding: 3pt 0; }
+.tight2 .headnote { margin-top: 10pt; }
+.tight2 .tags { margin-top: 9pt; }
+.tight2 .reveal { padding: 8pt 12pt 10pt; }
+.tight2 .step p, .tight2 .reveal p { line-height: 17.5pt; }
+.tight3 .step p, .tight3 .reveal p, .tight3 .headnote p { line-height: 16.75pt; }
+.tight3 .step { margin-top: 4pt; }
+
+.tight4 .recipe .meta, .tight4 .meta { font-size: 12pt; line-height: 17pt; }
+.tight4 .tags { margin-top: 7pt; padding: 7pt 0 5pt; }
+.tight4 .swap { padding: 6pt 8.6pt 6.5pt; margin-top: 6pt; }
+.tight4 .headnote { margin-top: 8pt; }
+.tight4 .headnote p { line-height: 16pt; }
+.tight4 .need { margin-top: 9pt; padding: 9pt 11.5pt 7pt; }
+.tight4 .need li { padding: 2.5pt 0; line-height: 14pt; }
+.tight4 .reveal p, .tight4 .step p { line-height: 16.5pt; }
+
+/* ---------- hot chocolate bar ---------- */
+.lineup .mug { border-top: 0.75pt solid var(--rule); padding-top: 8pt; margin-top: 10pt; }
+.lineup .intro + .mug { margin-top: 14pt; }
+.lineup .mug .mh { font: 800 18pt/22pt var(--disp); text-transform: uppercase; color: var(--acc); }
+.lineup .mug p:not(.mh) { margin-top: 1pt; color: var(--cream); }
+.tagnote { margin-top: 16pt; background: var(--cream); padding: 12pt 14.4pt 13pt; }
+.tagnote .lab { color: var(--red); }
+.tagnote p:not(.lab) { font-weight: 500; font-style: italic; color: var(--bg); margin-top: 3pt; }
+.essay .reveal { margin-top: 16pt; }
+.mix p.b:not(.kicker) { color: var(--body); }
+
+/* ---------- more from ---------- */
+.more .promo { border-top: 0.75pt solid var(--rule); padding-top: 14pt; margin-top: 14pt; }
+.more .h40 + .promo { margin-top: 18pt; }
+.more .promo .ph { font: 800 22pt/24pt var(--disp); text-transform: uppercase; color: var(--cream); margin-top: 1pt; }
+.more .promo .pi { font-style: italic; color: var(--muted); margin-top: 4pt; }
+.more .promo p:not(.lab):not(.pi):not(.ph) { margin-top: 6pt; color: var(--body); }
+
+.fixedpage > section { position: absolute; inset: 0; }
+
+/* even line breaks: balanced display titles, no one-word last lines in text */
+h1, .opener .otitle { text-wrap: balance; }
+p, li { text-wrap: pretty; }
