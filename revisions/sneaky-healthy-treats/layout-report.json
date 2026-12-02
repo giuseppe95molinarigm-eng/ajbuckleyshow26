@@ -1,0 +1,254 @@
+{
+ "pages": 69,
+ "recipes": [
+  {
+   "title": "A Note From AJ",
+   "pages": 1,
+   "tight": 2,
+   "lastFill": 96
+  },
+  {
+   "title": "The Cheat Code Gingerbread House",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 83
+  },
+  {
+   "title": "Ice Cream in a Bag",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 69
+  },
+  {
+   "title": "Hot Cocoa Bombs",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 77
+  },
+  {
+   "title": "Strawberry Santas",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 53
+  },
+  {
+   "title": "Churro Crunch",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 40
+  },
+  {
+   "title": "Magic Mousse",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 37
+  },
+  {
+   "title": "Dirt Cups",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 43
+  },
+  {
+   "title": "Reindeer Cheesecake Bites",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 57
+  },
+  {
+   "title": "Peanut Butter Cups",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 66
+  },
+  {
+   "title": "Peppermint Patties",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 43
+  },
+  {
+   "title": "Two Minute Mug Cake",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 57
+  },
+  {
+   "title": "Cookie Dough Bites",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 49
+  },
+  {
+   "title": "Jiggle Ornaments",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 66
+  },
+  {
+   "title": "Grinch Fluff",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 62
+  },
+  {
+   "title": "Kitchen Sink Bark",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 47
+  },
+  {
+   "title": "Santa Hat Brownie Bites",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 66
+  },
+  {
+   "title": "Snowman Truffles",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 60
+  },
+  {
+   "title": "Frostbite Berries",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 37
+  },
+  {
+   "title": "Elf Donut Holes",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 83
+  },
+  {
+   "title": "Bacon Candy Canes",
+   "pages": 2,
+   "tight": 0,
+   "lastFill": 47
+  }
+ ],
+ "problems": [],
+ "outline": [
+  {
+   "title": "Contents",
+   "level": 0,
+   "page": 2
+  },
+  {
+   "title": "A Note From AJ",
+   "level": 0,
+   "page": 4
+  },
+  {
+   "title": "How This Works",
+   "level": 0,
+   "page": 6
+  },
+  {
+   "title": "01  The Cheat Code Gingerbread House",
+   "level": 0,
+   "page": 8
+  },
+  {
+   "title": "02  Ice Cream in a Bag",
+   "level": 0,
+   "page": 11
+  },
+  {
+   "title": "03  Hot Cocoa Bombs",
+   "level": 0,
+   "page": 14
+  },
+  {
+   "title": "04  Strawberry Santas",
+   "level": 0,
+   "page": 17
+  },
+  {
+   "title": "05  Churro Crunch",
+   "level": 0,
+   "page": 20
+  },
+  {
+   "title": "06  Magic Mousse",
+   "level": 0,
+   "page": 23
+  },
+  {
+   "title": "07  Dirt Cups",
+   "level": 0,
+   "page": 26
+  },
+  {
+   "title": "08  Reindeer Cheesecake Bites",
+   "level": 0,
+   "page": 29
+  },
+  {
+   "title": "09  Peanut Butter Cups",
+   "level": 0,
+   "page": 32
+  },
+  {
+   "title": "10  Peppermint Patties",
+   "level": 0,
+   "page": 35
+  },
+  {
+   "title": "11  Two Minute Mug Cake",
+   "level": 0,
+   "page": 38
+  },
+  {
+   "title": "12  Cookie Dough Bites",
+   "level": 0,
+   "page": 41
+  },
+  {
+   "title": "13  Jiggle Ornaments",
+   "level": 0,
+   "page": 44
+  },
+  {
+   "title": "14  Grinch Fluff",
+   "level": 0,
+   "page": 47
+  },
+  {
+   "title": "15  Kitchen Sink Bark",
+   "level": 0,
+   "page": 50
+  },
+  {
+   "title": "16  Santa Hat Brownie Bites",
+   "level": 0,
+   "page": 53
+  },
+  {
+   "title": "17  Snowman Truffles",
+   "level": 0,
+   "page": 56
+  },
+  {
+   "title": "18  Frostbite Berries",
+   "level": 0,
+   "page": 59
+  },
+  {
+   "title": "19  Elf Donut Holes",
+   "level": 0,
+   "page": 62
+  },
+  {
+   "title": "20  Bacon Candy Canes",
+   "level": 0,
+   "page": 65
+  },
+  {
+   "title": "One More Thing",
+   "level": 0,
+   "page": 68
+  }
+ ]
+}

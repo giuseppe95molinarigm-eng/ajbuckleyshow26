@@ -1,0 +1,148 @@
+@font-face { font-family: Barlow; font-weight: 400; src: url(fonts/barlow-latin-400-normal.woff2); }
+@font-face { font-family: Barlow; font-weight: 400; font-style: italic; src: url(fonts/barlow-latin-400-italic.woff2); }
+@font-face { font-family: Barlow; font-weight: 500; src: url(fonts/barlow-latin-500-normal.woff2); }
+@font-face { font-family: Barlow; font-weight: 500; font-style: italic; src: url(fonts/barlow-latin-500-italic.woff2); }
+@font-face { font-family: Barlow; font-weight: 600; src: url(fonts/barlow-latin-600-normal.woff2); }
+@font-face { font-family: Barlow; font-weight: 700; src: url(fonts/barlow-latin-700-normal.woff2); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 600; src: url(fonts/barlow-condensed-latin-600-normal.woff2); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; src: url(fonts/barlow-condensed-latin-700-normal.woff2); }
+@font-face { font-family: "Big Shoulders"; font-weight: 800; src: url(fonts/big-shoulders-display-latin-800-normal.woff2); }
+
+:root {
+  --bg: #f4e7c8; --ink: #3b2a1e; --brown: #5a3e2b; --red: #c2412f; --green: #3e6250; --muted: #7c6e60;
+  --panel: #fbf3e0; --panel-line: #e8d7b4; --rule: #dcc6a0; --light: #fff6e6; --gold: #d08a3c;
+  --disp: "Big Shoulders", sans-serif; --cond: "Barlow Condensed", sans-serif;
+}
+@page { size: 324pt 576pt; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); }
+body { font-family: Barlow, sans-serif; color: var(--ink); font-size: 12.5pt; line-height: 18.75pt;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; font-kerning: normal; }
+#src { position: absolute; left: -10000px; top: 0; width: 324pt; }
+p, h1, h2, h3, ul, ol, blockquote { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { color: inherit; text-decoration: none; }
+.red { color: var(--red); }
+.xref { color: var(--red); text-decoration: underline; text-underline-offset: 2pt; }
+h1, .opener .otitle { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+
+/* ---------- page shell ---------- */
+.page { width: 324pt; height: 576pt; position: relative; overflow: hidden; background: var(--bg); break-after: page; }
+.page:last-child { break-after: auto; }
+.content { position: absolute; left: 28.8pt; right: 28.8pt; top: 39.6pt; height: 493.2pt; }
+.inner { display: flow-root; }
+.folio { position: absolute; left: 0; right: 0; top: 549.5pt; text-align: center; font: 600 9pt/1 var(--cond); color: var(--red); letter-spacing: 0.02em; }
+.inner > .b:first-child { margin-top: 0 !important; }
+.fixedpage > section { position: absolute; inset: 0; }
+
+/* ---------- shared type ---------- */
+.kicker { font: 600 9.5pt/12pt var(--cond); letter-spacing: 0.2em; text-transform: uppercase; color: var(--red); }
+h1 { font-family: var(--disp); font-weight: 800; text-transform: uppercase; color: var(--brown); letter-spacing: 0.005em; }
+.h40 { font-size: 40pt; line-height: 37pt; margin-top: 6pt; }
+.h36 { font-size: 36pt; line-height: 33pt; margin-top: 6pt; }
+.contents .h40 { margin-top: 0; }
+.lede { font-weight: 500; font-size: 14pt; line-height: 19.5pt; color: var(--ink); margin-top: 16pt; }
+.essay p.b { margin-top: 8.25pt; }
+.essay .lede.b { margin-top: 16pt; }
+.sign { margin-top: 14pt; }
+.sign .sd { font-style: italic; font-size: 10.5pt; line-height: 14pt; color: var(--muted); }
+.sign .sn { font: 800 20pt/23pt var(--disp); text-transform: uppercase; color: var(--red); }
+.sub { font: 800 16pt/18pt var(--disp); text-transform: uppercase; color: var(--red); letter-spacing: 0.02em; margin-top: 16pt; }
+.lab { font: 700 9.5pt/12pt var(--cond); letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); }
+
+/* ---------- title ---------- */
+.title .kicker { position: absolute; left: 28.8pt; top: 79pt; color: var(--green); }
+.title hr.short { position: absolute; left: 28.8pt; top: 102.5pt; width: 50pt; margin: 0; border: 0; border-top: 2.25pt solid var(--red); }
+.title .ttl { position: absolute; left: 28.8pt; top: 120pt; font-size: 60pt; line-height: 52.6pt; }
+.title .subtitle { position: absolute; left: 28.8pt; right: 28.8pt; top: 301.5pt; font-weight: 500; font-style: italic; font-size: 13pt; line-height: 17pt; }
+.title .tagline { position: absolute; left: 28.8pt; top: 327pt; font: 600 9.5pt/12pt var(--cond); letter-spacing: 0.12em; text-transform: uppercase; color: var(--green); }
+.title .author { position: absolute; left: 28.8pt; right: 28.8pt; top: 503pt; border-top: 0.75pt solid var(--rule); padding-top: 11pt; }
+.title .author p { font: 800 20pt/1 var(--disp); letter-spacing: 0.12em; text-transform: uppercase; color: var(--brown); }
+
+/* ---------- copyright ---------- */
+.copyright .cbox { padding-top: 228pt; font-size: 9.5pt; line-height: 14.25pt; color: var(--muted); }
+.copyright .cbox p + p { margin-top: 6.75pt; }
+.copyright .cname { font-weight: 600; color: var(--ink); }
+
+/* ---------- contents ---------- */
+.tap { font-style: italic; font-size: 10pt; line-height: 14pt; color: var(--muted); margin-top: 6pt; margin-bottom: 6pt; }
+.toc li { border-top: 0.75pt solid var(--rule); padding: 6.5pt 0 5pt; }
+.toc li a { display: flex; align-items: baseline; }
+.toc .tn { flex: 0 0 27.4pt; font: 800 12pt/1 var(--disp); color: var(--red); }
+.toc .tt { font: 600 10.5pt/13pt var(--cond); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink); }
+.toc li.part { border-top: 0; padding: 16pt 0 4pt; }
+.toc li.part a { font: 700 9.5pt/12pt var(--cond); letter-spacing: 0.16em; text-transform: uppercase; color: var(--red); }
+.inner > ul.toc:first-child > li.part:first-child { padding-top: 0; }
+.toc li.end { margin-top: 12pt; }
+
+/* ---------- openers ---------- */
+.opener .photo { position: absolute; left: 0; top: 0; width: 324pt; height: 432pt; object-fit: cover; }
+.opener .band { position: absolute; left: 28.8pt; right: 28.8pt; top: 432pt; height: 144pt; display: flex; flex-direction: column; justify-content: center; padding-top: 4pt; }
+.opener .badge { width: 36pt; height: 36pt; border-radius: 50%; background: var(--red); color: var(--light);
+  font: 800 18pt/36pt var(--disp); text-align: center; }
+.opener .otitle { font-size: 26pt; line-height: 24pt; margin-top: 10pt; }
+.part .full { position: absolute; inset: 0; width: 324pt; height: 576pt; object-fit: cover; }
+.part .ptext { position: absolute; left: 28.8pt; right: 28.8pt; top: 50pt; }
+.part .kicker { color: var(--light); }
+.part .ptitle { font-size: 40pt; line-height: 36pt; margin-top: 10pt; color: var(--light); }
+
+/* ---------- recipe ---------- */
+.recipe .stats { padding-top: 11pt; }
+.recipe .stats li { font: 600 10.5pt/15.8pt var(--cond); letter-spacing: 0.1em; text-transform: uppercase; color: var(--green); padding-left: 14.4pt; position: relative; }
+.recipe .stats li::before { content: ""; position: absolute; left: 0; top: 7.4pt; width: 8.6pt; height: 1.5pt; background: var(--red); }
+.headnote { margin-top: 13pt; border-left: 3pt solid var(--red); padding: 1pt 0 3pt 12.3pt; }
+.headnote p { font-weight: 500; font-style: italic; font-size: 12pt; line-height: 18pt; color: var(--ink); }
+.need { margin-top: 14pt; background: var(--panel); border: 0.75pt solid var(--panel-line); border-top: 4pt solid var(--green); padding: 9pt 11pt 9pt; }
+.need .nh { font: 800 16pt/18pt var(--disp); text-transform: uppercase; color: var(--red); letter-spacing: 0.02em; margin-bottom: 2pt; }
+.need li { font-size: 11.5pt; line-height: 15pt; color: var(--ink); padding: 4.5pt 0; }
+.need li + li { border-top: 0.75pt solid var(--rule); }
+.step { display: flex; margin-top: 9pt; }
+.sub + .step { margin-top: 5pt; }
+.step .n { flex: 0 0 18pt; height: 18pt; margin: 0.4pt 7.6pt 0 0; border-radius: 50%; background: var(--green); color: var(--light); text-align: center; font: 800 12pt/18.5pt var(--disp); }
+.step p { color: var(--ink); }
+.job { margin-top: 9pt; padding: 8pt 11.5pt 9.5pt; color: var(--light); }
+.sub + .job, .step + .job { margin-top: 14pt; }
+.job .jh { font: 800 16pt/19pt var(--disp); text-transform: uppercase; color: var(--light); letter-spacing: 0.01em; }
+.job p:not(.jh) { font-weight: 500; font-size: 12.5pt; line-height: 17pt; color: var(--light); margin-top: 1pt; }
+.job.kid { background: var(--red); }
+.job.grown { background: var(--green); }
+.job.sneak { background: var(--brown); }
+.job.sneak .jh { color: var(--gold); }
+
+/* ---------- how this works ---------- */
+.how .lede + .job { margin-top: 14pt; }
+.how .bys { margin-top: 22pt; }
+.tips li { border-top: 0.75pt dashed var(--rule); padding: 8pt 0 9pt; }
+.tips li:first-child { margin-top: 6pt; }
+.tips .ilab { font: 600 12.5pt/1 var(--cond); letter-spacing: 0.1em; text-transform: uppercase; color: var(--red); margin-right: 3pt; }
+
+/* ---------- one more thing ---------- */
+.more .promo { margin-top: 20pt; background: var(--brown); padding: 11pt 11.5pt 13pt; }
+.more .promo .ph { font: 800 24pt/26pt var(--disp); text-transform: uppercase; color: var(--bg); }
+.more .promo p:not(.lab):not(.ph) { font-weight: 500; line-height: 17pt; color: var(--bg); margin-top: 4pt; }
+
+/* ---------- tighter rhythm, per recipe or note, only when it saves a page or a large gap ---------- */
+.tight1 .step { margin-top: 6pt; }
+.tight1 .job { margin-top: 7pt; }
+.tight1 .need { margin-top: 11pt; }
+.tight1 .sub { margin-top: 12pt; }
+.tight1.essay p.b { margin-top: 6pt; }
+.tight1 .sign { margin-top: 10pt; }
+.tight2 .need li { padding: 3pt 0; }
+.tight2 .headnote { margin-top: 10pt; }
+.tight2 .step p { line-height: 17.5pt; }
+.tight2 .job { padding: 6.5pt 11.5pt 8pt; }
+.tight2 .lede { font-size: 13.5pt; line-height: 18.5pt; }
+.tight2.essay p.b:not(.lede) { line-height: 17.75pt; }
+.tight3 .step p, .tight3 .headnote p { line-height: 16.75pt; }
+.tight3 .step { margin-top: 4pt; }
+.tight3 .h36 { font-size: 34pt; line-height: 31pt; }
+.tight3 .essay .lede.b, .tight3.essay .lede.b { margin-top: 12pt; }
+.tight4 .stats { padding-top: 4pt; }
+.tight4 .headnote { margin-top: 8pt; }
+.tight4 .headnote p { line-height: 16pt; }
+.tight4 .need { margin-top: 9pt; padding: 7pt 11pt 7pt; }
+.tight4 .need li { padding: 2.5pt 0; line-height: 14pt; }
+.tight4 .step p, .tight4 .job p:not(.jh) { line-height: 16pt; }
+.tight4.essay p.b:not(.lede) { line-height: 17pt; }
